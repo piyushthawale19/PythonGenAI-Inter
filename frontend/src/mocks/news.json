@@ -1,0 +1,74 @@
+[
+  {
+    "id": "1",
+    "source": "TechCrunch",
+    "title": "OpenAI Releases GPT-5 with Extended Reasoning",
+    "summary": "OpenAI announced GPT-5 today featuring a new chain-of-thought reasoning engine capable of complex logic and autonomous agent workflows.",
+    "author": "Kyle Wiggers",
+    "published_at": "2025-03-18T10:30:00Z",
+    "url": "https://techcrunch.com/openai-gpt-5",
+    "tags": ["GPT-5", "OpenAI", "LLM"],
+    "is_favorite": false,
+    "impact_score": 98
+  },
+  {
+    "id": "2",
+    "source": "Google AI",
+    "title": "Gemini 2.0 Sets New State of the Art on Multimodal Benchmarks",
+    "summary": "Google's latest Gemini 2.0 Ultra model seamlessly processes native video, audio, and text, outperforming competitors on massive scale tasks.",
+    "author": "Sundar Pichai",
+    "published_at": "2025-03-17T14:15:00Z",
+    "url": "https://blog.google/technology/ai/gemini-2",
+    "tags": ["Gemini", "Google", "Multimodal"],
+    "is_favorite": false,
+    "impact_score": 95
+  },
+  {
+    "id": "3",
+    "source": "Anthropic",
+    "title": "Claude 3.5 Opus Unveiled: The Researcher's Companion",
+    "summary": "Anthropic has released their most capable model yet, focusing on deep research capabilities and significantly reduced hallucinations.",
+    "author": "Dario Amodei",
+    "published_at": "2025-03-16T09:00:00Z",
+    "url": "https://anthropic.com/news/claude-3-5",
+    "tags": ["Claude", "Anthropic", "Research"],
+    "is_favorite": false,
+    "impact_score": 93
+  },
+  {
+    "id": "4",
+    "source": "arXiv",
+    "title": "Scaling Laws for Infinite Context Windows",
+    "summary": "A new research paper details how to dynamically expand context windows without quadratic memory costs by utilizing sparse attention routing.",
+    "author": "Yann LeCun et al.",
+    "published_at": "2025-03-15T18:45:00Z",
+    "url": "https://arxiv.org/abs/2503.99999",
+    "tags": ["Research", "Transformers", "Context"],
+    "is_favorite": false,
+    "impact_score": 88
+  },
+  {
+    "id": "5",
+    "source": "Reddit ML",
+    "title": "PSA: Llama 4 70B Quantized fits on a single RTX 4090",
+    "summary": "Community members have confirmed that using 2-bit quantization, Meta's Llama 4 70B runs surprisingly well on consumer GPUs.",
+    "author": "u/LocalLlamaEnjoyer",
+    "published_at": "2025-03-18T22:15:00Z",
+    "url": "https://reddit.com/r/LocalLLaMA/llama4",
+    "tags": ["Llama", "Open-Source", "Quantization"],
+    "is_favorite": false,
+    "impact_score": 85
+  },
+  {
+    "id": "6",
+    "source": "Wired",
+    "title": "The Next Frontier: AI coding autonomous agents",
+    "summary": "How AI agents are moving from simple code generation to maintaining entire codebases, fixing bugs, and deploying autonomously.",
+    "author": "Will Knight",
+    "published_at": "2025-03-14T08:00:00Z",
+    "url": "https://wired.com/story/ai-coding-agents",
+    "tags": ["Agents", "Coding", "Software"],
+    "is_favorite": false,
+    "impact_score": 82
+  }
+]
